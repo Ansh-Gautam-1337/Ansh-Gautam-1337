@@ -146,7 +146,7 @@ ghost    65534   0.0   0.1  Z     [sleep] <defunct>
 ## `0x07` › ./worm --target=contribution-graph
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/ansh-gautam-1337/ansh-gautam-1337/output/worm.svg" alt="worm propagating through the contribution graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/Ansh-Gautam-1337/Ansh-Gautam-1337/output/worm.svg" alt="worm propagating through the contribution graph" />
 </div>
 
 ## `0x08` › classified
