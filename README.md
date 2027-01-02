@@ -28,7 +28,7 @@
 <img src="https://komarev.com/ghpvc/?username=ansh-gautam-1337&label=INTRUSIONS%20DETECTED&color=00ff41&style=for-the-badge" alt="intrusions detected" />
 
 <!--UPLINK:START-->
-<p align="center"><code>⟨ last seen 2027-01-01 19:56 UTC · exit node 198.51.100.223 (Singapore, SG) · 9 hops · packets: 0 returned ⟩</code></p>
+<p align="center"><code>⟨ last seen 2027-01-02 06:35 UTC · exit node 203.0.113.109 (Oslo, NO) · 7 hops · attribution: none ⟩</code></p>
 <!--UPLINK:END-->
 
 </div>
